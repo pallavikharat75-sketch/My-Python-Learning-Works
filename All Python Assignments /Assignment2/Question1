@@ -1,0 +1,28 @@
+print("First varable String")
+
+Name = "Ganesh"
+
+print("Value Of  variable:",Name)
+print("Data type:",type(Name))
+print("Mamory Address:",id(Name))
+
+ 
+print("Second varable Integer")
+
+a = 100
+
+print("Value Of  variable:",a)
+print("Data type:",type(a))
+print("Mamory Address:",id(a))
+
+
+#Output
+
+#First varable String
+#Value Of  variable: Ganesh
+#Data type: <class 'str'>
+#Mamory Address: 1928536275584
+#Second varable Integer
+#Value Of  variable: 100
+#Data type: <class 'int'>
+#Mamory Address: 140717667692912
