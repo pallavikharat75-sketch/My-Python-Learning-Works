@@ -1,27 +1,22 @@
-#4. Write a program which accepts one number and prints binary equivalent
+#4. Write a lambda function using reduce() which accepts a list of numbers and returns the addition of all elements
 
-def Binarycheck(No):  
-    Binry = ""
+from functools import reduce
 
-    for i in range (No):
-        Binry = str(No % 2) + Binry
-        No = No // 2
-        if No == 0:
-            break
-      
-    print("Binary Equivalent is: ", Binry)   
-
-                     
+Addition = lambda A,B: A + B
+        
 def main():
-    Num= int(input("Enter a Number: "))
-  
-    Binarycheck(Num)
-    
+    Data = [1,2,3,4,5,6]
+    print("input Data: " , Data)
+
+    RData = reduce(Addition, Data)
+    print("Data after Reduce(Addition of all elements) :", RData)
+
 if __name__ == "__main__":
     main()
 
 
 
-#Output
-#Enter a Number: 10
-#Binary Equivalent is:  1010
+
+# Output
+#input Data:  [1, 2, 3, 4, 5, 6]
+#Data after Reduce(Addition of all elements) : 21
