@@ -1,0 +1,24 @@
+print("Both variable contain same value 10 so both variable have same ID")
+
+a = 10
+b = 10
+
+print(a)
+print(b)
+
+print(id(a))
+print(id(b))
+
+
+print("Both variable contain list with value 10 so both variable have different ID")
+
+a = [10]
+b = [10]
+
+print(a)
+print(b)
+
+print(id(a))
+print(id(b))
+
+
